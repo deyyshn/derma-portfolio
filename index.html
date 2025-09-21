@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dee Portfolio</title>
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <!-- AOS Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; scroll-behavior: smooth;}
+    body { font-family:'Poppins', sans-serif; background: linear-gradient(135deg,#1a1a2e,#16213e); color:#f5f5f5;}
+    
+    /* Header */
+    header { position:fixed; top:0; left:0; width:100%; background: rgba(22,33,62,0.85); backdrop-filter: blur(10px); display:flex; justify-content:space-between; align-items:center; padding:20px 10%; z-index:1000;}
+    header h1 { font-family:'Playfair Display', serif; font-size:1.8rem; color:#fff; text-shadow:0 0 8px #e94560;}
+    nav a { margin:0 15px; text-decoration:none; color:#f5f5f5; transition:0.3s;}
+    nav a:hover { color:#e94560; text-shadow:0 0 8px #e94560;}
+    
+    section { min-height:100vh; padding:120px 10% 80px;}
+    
+    /* Hero */
+    .hero { display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center;}
+    .hero h2 { font-size:3rem; margin-bottom:15px; font-family:'Playfair Display', serif; text-shadow:0 0 12px #66fcf1;}
+    .hero p { font-size:1.2rem; max-width:600px; color:#dcdcdc;}
+    
+    /* About */
+    .about { display:flex; gap:50px; align-items:center; flex-wrap:wrap; }
+    .about img { width:300px; border-radius:20px; box-shadow:0 0 20px #e94560;}
+    .about-text { flex:1;}
+    .about-text h3 { font-size:2rem; margin-bottom:15px; color:#66fcf1;}
+    .about-text p { line-height:1.8; color:#ddd;}
+    
+    /* Skills */
+    .skills h3 { font-size:2rem; margin-bottom:20px; color:#66fcf1;}
+    .skill { margin-bottom:20px;}
+    .skill p { margin-bottom:5px;}
+    .progress { background:#333; border-radius:25px; overflow:hidden;}
+    .progress-bar { height:12px; background: linear-gradient(90deg,#e94560,#66fcf1); width:0%; transition: width 2s;}
+    
+    /* Portfolio */
+    .portfolio h3 { font-size:2rem; margin-bottom:20px; color:#66fcf1;}
+    .projects { display:grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap:20px;}
+    .card { background:#222; padding:20px; border-radius:15px; box-shadow:0 0 12px rgba(233,69,96,0.4); transition: transform 0.4s, box-shadow 0.4s;}
+    .card:hover { transform: translateY(-10px); box-shadow:0 0 20px rgba(102,252,241,0.6);}
+    .card a { display:inline-block; margin-top:10px; color:#66fcf1; text-decoration: underline; transition:0.3s;}
+    .card a:hover { color:#e94560; text-shadow:0 0 8px #e94560;}
+    
+    /* Contact */
+
+    .contact h3 { font-size:2rem; margin-bottom:20px; color:#66fcf1;}
+    .contact p { margin-bottom:10px;}
+    .contact a { color:#66fcf1; text-decoration: underline; transition:0.3s;}
+    .contact a:hover { color:#e94560; text-shadow:0 0 8px #e94560;}
+    
+    footer { text-align:center; padding:20px; background:#0f0f1a; font-size:0.9rem; color:#aaa;}
+  </style>
+</head> 
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Derma's Portfolio</h1>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero" data-aos="fade-up">
+    <h2>Hi, I'm Dermawati Siahaan 👋</h2>
+    <p>Welcome to my portfolio. Scroll down to see my skills, projects, and contact information.</p>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <img src="gambarde.jpg.jpg" alt="Profile Picture" data-aos="fade-right">
+    <div class="about-text" data-aos="fade-left">
+      <h3>About Me</h3>
+      <p> Halo! Aku seorang mahasiswa baru Jurusan Ekonomi di 
+<a href="https://www.universitaspertamina.ac.id" target="_blank" style="color:#66fcf1; text-decoration:underline;">Universitas Pertamina</a> 
+ yang selalu antusias mencoba hal-hal baru dan terus belajar untuk mengasah skill. Aku senang bekerja sama dalam tim, berbagi ide kreatif dan inovatif, serta mencari solusi dari berbagai perspektif. Aku sangat tertarik dengan dunia bisnis dan keuangan, termasuk strategi, analisis pasar, dan cara mengelola sumber daya secara efektif. My passion lies in business, finance, and analytical thinking, yang membantuku mendekati desain UI/UX dengan mindset yang terstruktur dan fokus pada pengalaman pengguna yang efektif. 
+        Dalam setiap proyek, aku berusaha membuat desain yang tidak hanya menarik secara visual, tapi juga user-friendly dan impactful. Aku selalu bersemangat untuk terus berkembang, bereksperimen, dan mengubah ide menjadi pengalaman yang meaningful bagi pengguna, sambil mengintegrasikan insight bisnis dan keuangan ke dalam setiap solusi desain yang aku buat.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills" data-aos="fade-up">
+    <h3>Skills</h3>
+    <div class="skill">
+      <p>Teamwork & Public Speaking</p>
+      <div class="progress"><div class="progress-bar" style="width:90%"></div></div>
+    </div>
+    <div class="skill">
+      <p>Microsoft Word, Excel, Visual Studio Code, Canva </p>
+      <div class="progress"><div class="progress-bar" style="width:84%"></div></div>
+    </div>
+    <div class="skill">
+      <p>Problem Solving </Code></p>
+      <div class="progress"><div class="progress-bar" style="width:95%"></div></div>
+    <div class="skill">
+    </div>
+      <p>UX Documentation: Case Studies, Design Proposals, & Project Journals </Code></p>
+      <div class="progress"><div class="progress-bar" style="width:87%"></div></div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="portfolio" id="portfolio" data-aos="zoom-in">
+    <h3>Portfolio</h3>
+    <div class="projects">
+      <div class="card">
+        <h4>Creative Project</h4>
+        <p>Business Case Proposal</p>
+        <a href="NextGen Proposal Business Case (1).pdf" target="_blank">View PDF</a>
+      </div>
+      <div class="card">
+        <h4>Business Analysis</h4>
+        <p>Analisis Anggaran Business Case</p>
+        <a href="NextGen Proposal Business Case (1).pdf" target="_blank">View PDF</a>
+      </div>
+      <div class="card">
+        <h4>Desain Poster</h4>
+     <img src="Poster Globalisasi Sosial Budaya Ilustratif Ungu dan Oranye.jpg" alt="Project 3 Image" style="width:100%; border-radius:10px; margin-top:10px; box-shadow:0 0 10px #66fcf1;">
+</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact" data-aos="fade-up">
+  <h3>Contact Me</h3>
+  <div style="display:flex; gap:30px; font-size:2rem;">
+    <!-- Gmail -->
+    <a href="mailto:deaasiahaan@gmail.com" target="_blank" title="Email">
+      <i class="fas fa-envelope" style="color:#e94560;"></i>
+    </a>
+    <!-- LinkedIn -->
+    <a href="https://www.linkedin.com/in/dermawati-siahaan-1347a6314?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" title="LinkedIn">
+      <i class="fab fa-linkedin" style="color:#0a66c2;"></i>
+    </a>
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/deyyshn" target="_blank" title="Instagram">
+      <i class="fab fa-instagram" style="color:#f77737;"></i>
+    </a>
+  </div>
+</section>
+
+
+  <footer>
+    <p>© 2025 Dee Portfolio. All Rights Reserved.</p>
+  </footer>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1200 });
+  </script>
+</body>
+</html>
